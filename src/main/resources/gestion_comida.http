@@ -1,0 +1,41 @@
+### Listar todos los productos
+GET http://localhost:8080/api/v1/gestion-service/comida
+Authorization: Basic YWRtaW46MTIzNDU=
+Accept: application/json
+
+### Obtener producto por ID
+GET http://localhost:8080/api/v1/gestion-service/comida/1
+Authorization: Basic YWRtaW46MTIzNDU=
+Accept: application/json
+
+### Listar productos paginados
+GET http://localhost:8080/api/v1/gestion-service/comida/page/0
+Authorization: Basic YWRtaW46MTIzNDU=
+Accept: application/json
+
+### Crear un nueva comida
+POST http://localhost:8080/api/v1/gestion-service/comida
+Content-Type: application/json
+Authorization: Basic YWRtaW46MTIzNDU=
+
+{
+  "nombre": "Pizza hawaiana",
+  "descripcion": "Con jamón y piña",
+  "precio": 32000
+}
+
+### Actualizar producto existente
+PUT http://localhost:8080/api/v1/gestion-service/comida
+Authorization: Basic YWRtaW46MTIzNDU=
+Content-Type: application/json
+
+{
+  "nombre": "Hamburguesa doble actualizada",
+  "descripcion": "Ahora con gaseosa incluida",
+  "precio": 28000
+}
+
+### Eliminar producto
+DELETE http://localhost:8080/api/v1/gestion-service/comida/1
+Authorization: Basic YWRtaW46MTIzNDU=
+Content-Type: application/json

@@ -92,6 +92,20 @@ public class GestionRestController {
         Page<Gestion> pageGestion = iGestionService.findAll(pageable);
         return ResponseEntity.ok(pageGestion);
     }
+
+    @GetMapping("/comida/{id}")
+    public ResponseEntity<Map<String, Object>> getById(@PathVariable Long id) {
+        Map<String, Object> response = new HashMap<>();
+        Gestion gestion = iGestionService.findById(id);
+
+        if (gestion != null) {
+            response.put("comida", gestion);
+            return ResponseEntity.ok(response);
+        }
+
+        response.put("error", "Comida no encontrada");
+        return ResponseEntity.status(HttpStatus.NOT_FOUND).body(response);
+    }
 }
 
 
