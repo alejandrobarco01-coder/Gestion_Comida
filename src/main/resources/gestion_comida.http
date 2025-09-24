@@ -19,9 +19,12 @@ Content-Type: application/json
 Authorization: Basic YWRtaW46MTIzNDU=
 
 {
+  "id": 6,
   "nombre": "Pizza hawaiana",
   "descripcion": "Con jamón y piña",
-  "precio": 32000
+  "precio": 32000,
+  "orden": 6,
+  "foto": "foto.jpg"
 }
 
 ### Actualizar producto existente
@@ -30,9 +33,12 @@ Authorization: Basic YWRtaW46MTIzNDU=
 Content-Type: application/json
 
 {
-  "nombre": "Hamburguesa doble actualizada",
-  "descripcion": "Ahora con gaseosa incluida",
-  "precio": 28000
+  "id": 3,
+  "nombre": "Hamburguesa actua",
+  "descripcion": "Ahora bebida incluida",
+  "precio": 28000,
+  "orden": 3,
+  "foto": "foto2.jpg"
 }
 
 ### Eliminar producto
